@@ -1,0 +1,11 @@
+schema: workflow/2022.04
+name: Google Drive question about getting doc conents from new or updated trigger
+settings:
+  error_notification: true
+triggers:
+- id: dc_pJu1Ypz
+steps:
+- namespace: code
+  runtime: nodejs20.x
+  uses: "./code/entry.js"
+
